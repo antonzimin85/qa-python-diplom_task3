@@ -1,0 +1,1 @@
+{"uuid": "19e6dc2e-70d2-4174-a1e0-fcb4d3ef370d", "children": ["651558ed-8b4f-4b07-8ee3-093de22f20fc"], "befores": [{"name": "login_page", "status": "passed", "steps": [{"name": "Кликаем на ссылку \"Личный Кабинет\"", "status": "passed", "start": 1759821902057, "stop": 1759821907648}], "start": 1759821902057, "stop": 1759821907648}], "start": 1759821902057, "stop": 1759821914021}
